@@ -14,4 +14,8 @@ public class Person implements Comparable<Person> {
     public int compareTo(Person other) {
         return this.lastName.compareTo(other.lastName);
     }
+    @Override
+    public String toString() {
+        return firstName + " " + lastName + " - Age: " + age;
+    }
 }
